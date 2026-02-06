@@ -1,12 +1,10 @@
 {
-  "name" : "CodeSpace for Skills!",
-    "customization": {
-      "vscode": {
-        "extensions" : {
-          "Github.copilot"
-        }
-      }
+  "name": "CodeSpace for Skills!",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot"
+      ]
     }
+  }
 }
-
-    
